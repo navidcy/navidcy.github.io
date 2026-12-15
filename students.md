@@ -29,11 +29,8 @@ These are living documents that reside at [github.com/navidcy/group-guidelines](
 ## Masters/Honours
 
 - Lara Buhagiar<br />
-  February 2026 - November 2029; University of Melbourne (**Masters**) <br/>
+  February 2026 - November 2029; University of Melbourne (**Master of Science**) <br/>
 
-
-- [Md Ayshik Rahman Khan][ayshik-scholar] (**Masters**) <br/>
-  July 2024 - ; University of Melbourne
 
 # Alumni
 
@@ -49,9 +46,11 @@ These are living documents that reside at [github.com/navidcy/group-guidelines](
 
 ### Masters/Honours
 
-- Tatiana Prada Lopez <br/>
-  July 2025 - June 2026; University of Melbourne (**Masters**) <br/>
+- [Md Ayshik Rahman Khan][ayshik-scholar] (**Master of Philosophy**) <br/>
+  July 2024 - November 2026; University of Melbourne
 
+- Tatiana Prada Lopez <br/>
+  July 2025 - June 2026; University of Melbourne (**Master of Climate Science**) <br/>
 
 - [Elise Palethorpe][elise-website] <br/>
   February 2022 - November 2022; Australian National University (**Honours**) <br/>
