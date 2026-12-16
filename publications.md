@@ -11,18 +11,22 @@ title: Publications
 
 
 <!--
-0. Wagner,&nbsp;G.&nbsp;L, et al. (2026). {Differentiable atmospheric modeling from cloud chambers to cyclones with Breeze. _J. Adv. Model. Earth Sy._ (submitted on Nov 2026; doi:[10.22541/essoar.15002225/v1](https://doi.org/10.22541/essoar.15002225/v1)) [<span class="btn btn-default btn-xs{{end}}" style="font-family:sans-serif;">datasets and notebooks</span>][RK-timestepper-repo] [<span class="btn btn-info btn-xs{{end}}" style="font-family:sans-serif;">doi</span>][RK-timestepper-doi]{:target="_blank"} [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][RK-timestepper]
 
 
 0. Sohail,&nbsp;T., Holmes,&nbsp;R.&nbsp;M., **Constantinou,&nbsp;N.&nbsp;C.**, and Spence,&nbsp;P. (2026) An ocean emulator for Australia's ACCESS-OM2 ocean--sea ice. _Geophys. Res. Lett._ (submitted on Nov 2026; doi:[10.22541/essoar.15002225/v1](https://doi.org/10.22541/essoar.15002225/v1)) [<span class="btn btn-default btn-xs{{end}}" style="font-family:sans-serif;">datasets and notebooks</span>][RK-timestepper-repo] [<span class="btn btn-info btn-xs{{end}}" style="font-family:sans-serif;">doi</span>][RK-timestepper-doi]{:target="_blank"} [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][RK-timestepper]
+
+
+0. Wagner,&nbsp;G.&nbsp;L, et al. (2026). {Differentiable atmospheric modeling from cloud chambers to cyclones with Breeze. _J. Adv. Model. Earth Sy._ (submitted on Nov 2026; doi:[10.22541/essoar.15002225/v1](https://doi.org/10.22541/essoar.15002225/v1)) [<span class="btn btn-default btn-xs{{end}}" style="font-family:sans-serif;">datasets and notebooks</span>][RK-timestepper-repo] [<span class="btn btn-info btn-xs{{end}}" style="font-family:sans-serif;">doi</span>][RK-timestepper-doi]{:target="_blank"} [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][RK-timestepper]
 
 
 0. Meyer,&nbsp;A., Langlais,&nbsp;C., Vilela-Silva,&nbsp;F., Marcheggiani,&nbsp;A., Aiken,&nbsp;C., Chapman,&nbsp;C.C., **Constantinou,&nbsp;N.&nbsp;C.**, Hogg,&nbsp;A.&nbsp;McC., Legresy,&nbsp;B., and Bindoff,&nbsp;N.&nbsp;L. (2026) Changing Southern Ocean meander drives multi-decadal atmospheric trends. _Geophys. Res. Lett._ (submitted on Nov 2026; doi:[10.22541/essoar.15002225/v1](https://doi.org/10.22541/essoar.15002225/v1)) [<span class="btn btn-default btn-xs{{end}}" style="font-family:sans-serif;">datasets and notebooks</span>][RK-timestepper-repo] [<span class="btn btn-info btn-xs{{end}}" style="font-family:sans-serif;">doi</span>][RK-timestepper-doi]{:target="_blank"} [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][RK-timestepper]
 
 
 0. Burns,&nbsp;K.&nbsp;J., **Constantinou,&nbsp;N.&nbsp;C.**, and Adcroft,&nbsp;A. (2026) A correction to the Taylor coefficients of the conformal cubed-sphere map. _J. Adv. Model. Earth Sy._ (submitted on Nov 2026; doi:[10.22541/essoar.15002225/v1](https://doi.org/10.22541/essoar.15002225/v1)) [<span class="btn btn-default btn-xs{{end}}" style="font-family:sans-serif;">datasets and notebooks</span>][RK-timestepper-repo] [<span class="btn btn-info btn-xs{{end}}" style="font-family:sans-serif;">doi</span>][RK-timestepper-doi]{:target="_blank"} [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][RK-timestepper]
--->
 
+
+0. Uchida,&nbsp;T., Deremble,&nbsp;B., **Constantinou,&nbsp;N.&nbsp;C.**, Lo&nbsp;Piccolo,&nbsp;A., Silvestri,&nbsp;S., and Zolina,&nbsp;O.&nbsp;G. (2026). Effect of thickness-weighted average on wavenumber spectra of mesoscale eddy variability. _Ocean Model._ (submitted on Dec 2026) [<span class="btn btn-default btn-xs{{end}}" style="font-family:sans-serif;">datasets and notebooks</span>][TWA-eddies-repo]{:target="_blank"} [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][TWA-eddies]
+-->
 
 0. **Constantinou,&nbsp;N.&nbsp;C.**\*, Neme,&nbsp;J.\*, Aguiar,&nbsp;W., Auger,&nbsp;M., Barnes,&nbsp;A.&nbsp;J., Beucher,&nbsp;R., Bhagtani,&nbsp;D., Bull,&nbsp;C.&nbsp;Y.&nbsp;S., Curtin,&nbsp;K., Dawson,&nbsp;H., Day,&nbsp;N., Dias,&nbsp;F.&nbsp;B., Doddridge,&nbsp;E.&nbsp;W., Ellepola,&nbsp;A., Fierro-Arcos,&nbsp;D., Gibson,&nbsp;A., Heerdegen,&nbsp;A., Hogg,&nbsp;A.&nbsp;McC., Holmes,&nbsp;R.&nbsp;M., Huguenin,&nbsp;M.&nbsp;F., Huneke,&nbsp;W., Jeffree,&nbsp;J., Kiss,&nbsp;A.&nbsp;E., Li,&nbsp;M., Malan,&nbsp;N., Martin,&nbsp;P., Martínez-Moreno,&nbsp;J., Meijer,&nbsp;J.&nbsp;J., Meng,&nbsp;H., Moore,&nbsp;T., Moorman,&nbsp;R., Morrison,&nbsp;A.&nbsp;K., Munroe,&nbsp;J., Narayanan,&nbsp;A., Oliveira,&nbsp;M., Ong,&nbsp;E.&nbsp;Q.&nbsp;Y., Ribeiro&nbsp;Santos,&nbsp;N., Rosevear,&nbsp;M.&nbsp;G., Savita,&nbsp;A., Schmidt,&nbsp;C., Sohail,&nbsp;T., Spence,&nbsp;P., Squire,&nbsp;D.&nbsp;T., Steketee,&nbsp;A., Turner,&nbsp;C., Vilela da Silva,&nbsp;F., White,&nbsp;M., Yang,&nbsp;L., Yung,&nbsp;C., and Zika,&nbsp;J. (2026). COSIMA Cookbook: A community-driven resource for ocean and sea ice modeling science. _Bull. Amer. Meteor. Soc._, submitted. [arXiv:2611.30182][]{:target="_blank"} [<span class="btn btn-default btn-xs{{end}}" style="font-family:sans-serif;">repository</span>][cosima-cookbook-repo]{:target="_blank"} [<span class="btn btn-default btn-xs{{end}}" style="font-family:sans-serif;">documentation</span>][cosima-cookbook-docs]{:target="_blank"} [<span class="btn btn-success btn-xs{{end}}" style="font-family:sans-serif;">arXiv</span>][arXiv:2611.30182]{:target="_blank"} [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][cosima-cookbook]<br/>
 \* contributed equally
@@ -222,6 +226,7 @@ Selection of press coverage: [<span class="btn btn-default btn-xs{{end}}" style=
 
 - Formation of large-scale structures by turbulence in rotating planets, Ph.D. thesis, National and Kapodistrian University of Athens, 2015. [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][phd_eng]
 
+[TWA-eddies-repo]: https://github.com/roxyboy/channegans
 [la-nina-flavours-repo]: https://github.com/navidcy/LaNina-flavours
 [cosima-cookbook-repo]: https://github.com/COSIMA/cosima-recipes
 [cosima-cookbook-docs]: https://cosima-recipes.readthedocs.io/en/latest/
@@ -250,6 +255,7 @@ Selection of press coverage: [<span class="btn btn-default btn-xs{{end}}" style=
 [regional-mom6-docs]: https://regional-mom6.readthedocs.io/en/latest/
 [regional-mom6-JOSS-review]: https://joss.theoj.org/papers/d396435c09aae4c2f4b62cdbc1493c1e
 
+[TWA-eddies]: TWA-eddies.pdf
 [la-nina-flavours]: LaNina-flavours.pdf
 [cosima-cookbook]: cosima-cookbook.pdf
 [RK-timestepper]: RK-timestepper.pdf
