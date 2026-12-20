@@ -32,6 +32,7 @@ In August 2021, as part of the Atlas of Life South Coast National Science Week (
 
 I write for [The Conversation](https://theconversation.com){:target="_blank"} when our research has a story worth telling to a wider audience:
 
+- Meet Kelvin – the thousand‑kilometre wave you’ve never heard of (January 2027, with Felicity McCormack)
 - [Antarctica has its own 'shield' against warm water – but this could now be under threat](https://theconversation.com/antarctica-has-its-own-shield-against-warm-water-but-this-could-now-be-under-threat-255738){:target="_blank"} (May 2025, with Ellie Ong, Matthew England, and Ed Doddridge)
 - [How machine learning is helping us fine-tune climate models to reach unprecedented detail](https://theconversation.com/how-machine-learning-is-helping-us-fine-tune-climate-models-to-reach-unprecedented-detail-165818){:target="_blank"} (August 2021)
 - [Satellites reveal ocean currents are getting stronger, with potentially significant implications for climate change](https://theconversation.com/satellites-reveal-ocean-currents-are-getting-stronger-with-potentially-significant-implications-for-climate-change-159461){:target="_blank"} (April 2021, with Josué Martínez-Moreno, Andy Hogg, Matthew England, Andrew Kiss, and Adele Morrison)

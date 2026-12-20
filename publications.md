@@ -187,6 +187,9 @@ Selection of press coverage: [<span class="btn btn-default btn-xs{{end}}" style=
 ## Other Publications
 
 
+0. **Constantinou,&nbsp;N.&nbsp;C.** and McCormack,&nbsp;F. (2027). Meet Kelvin – the thousand‑kilometre wave you’ve never heard of, _The Conversation_, January 1st, 2027.
+
+
 0. Bhagtani,&nbsp;D., Hogg,&nbsp;A.&nbsp;McC., Holmes,&nbsp;R.&nbsp;M., and **Constantinou,&nbsp;N.&nbsp;C.** (2025). Unravelling how winds and surface heat fluxes control the Atlantic Ocean's meridional heat transport. [arXiv:2401.14230][]{:target="_blank"} [<span class="btn btn-success btn-xs{{end}}" style="font-family:sans-serif;">arXiv</span>][arXiv:2401.14230]{:target="_blank"} [<span class="btn btn-primary btn-xs{{end}}" style="font-family:sans-serif;">pdf</span>][atlanticMHT]
 
 
