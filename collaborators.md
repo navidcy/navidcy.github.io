@@ -66,6 +66,11 @@ I am lucky to work with a wonderful bunch of people. A non-exhaustive list of my
     British Antarctic Survey
   </div>
   <div class="collaborator">
+    <a href="https://research.monash.edu/en/persons/felicity-mccormack" target="_blank"><img src="/img/collaborators/mccormack.jpg" alt="Felicity McCormack" /></a><br/>
+    <a href="https://research.monash.edu/en/persons/felicity-mccormack" target="_blank">Felicity McCormack</a><br/>
+    Monash University
+  </div>
+  <div class="collaborator">
     <a href="https://www.katemilligan.com.au" target="_blank"><img src="/img/collaborators/milligan.jpg" alt="Kate Milligan" /></a><br/>
     <a href="https://www.katemilligan.com.au" target="_blank">Kate Milligan</a><br/>
     Sydney Conservatorium of Music, University of Sydney
