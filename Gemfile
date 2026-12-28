@@ -7,7 +7,7 @@ gem "faraday", "~> 2.15"
 
 # Ruby 3.4+/4 default-gem breakouts
 gem "webrick", "~> 1.9"
-gem "csv", "~> 3.3"
+gem "csv", "~> 3.4"
 gem "base64", "~> 0.3.0"
 gem "bigdecimal"
 
